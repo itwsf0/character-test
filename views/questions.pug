@@ -31,6 +31,9 @@ html(lang="ja")
                         .d-flex.justify-content-between.mt-4
                           if index > 0
                             button.btn.btn-secondary.me-2(type="button" data-bs-target="#questionCarousel" data-bs-slide="prev") 戻る
+                          else 
+                            div
+                          
                           if index < questions.length - 1
                             button.btn.btn-primary(type="button" data-bs-target="#questionCarousel" data-bs-slide="next") 次へ
                           else
